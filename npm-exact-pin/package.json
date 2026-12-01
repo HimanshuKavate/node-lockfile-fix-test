@@ -1,8 +1,0 @@
-{
-  "name": "npm-exact-pin",
-  "version": "1.0.0",
-  "private": true,
-  "dependencies": {
-    "minimist": "1.2.5"
-  }
-}
